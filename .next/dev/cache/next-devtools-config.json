@@ -1,0 +1,11 @@
+{
+  "devToolsPanelSize": {
+    "__nextjs-dev-tools-panel-size_segment-explorer": {
+      "width": 250,
+      "height": 375
+    }
+  },
+  "devToolsPanelPosition": {
+    "__nextjs-dev-tools-panel-position_segment-explorer": "bottom-left"
+  }
+}
